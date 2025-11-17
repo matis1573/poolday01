@@ -1,13 +1,1 @@
-#~N°1
-### FIRST_NAV.SH ###
-#|
-# bash ./first_nav.sh << pour executer le script
-
-#~N°2
-### SYSTEM_INFO.SH ###
-#|
-# cd /mnt/c/Users/FPRO9/Desktop/VSCODE << pour avoir le repertoire 
-#|
-# chmod +x system_info.sh << pour le rendre executable
-#|
-# ./system_info.sh << pour executer le script
+WEB POOL PROJET JOURS 1 / ETAPE 1,2,3,4
